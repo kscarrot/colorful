@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Surface 色阶（背景色系）— 初始色相: 210（蓝灰色） */
+  --color-surface-50: hsl(210, 30%, 97%);
+  --color-surface-100: hsl(210, 40%, 94%);
+  --color-surface-200: hsl(210, 50%, 88%);
+  --color-surface-300: hsl(210, 55%, 78%);
+  --color-surface-400: hsl(210, 60%, 65%);
+  --color-surface-500: hsl(210, 70%, 50%);
+  --color-surface-600: hsl(210, 72%, 40%);
+  --color-surface-700: hsl(210, 65%, 32%);
+  --color-surface-800: hsl(210, 55%, 25%);
+  --color-surface-900: hsl(210, 50%, 18%);
+  --color-surface-950: hsl(210, 45%, 10%);
+
+  /* Primary 色阶（主题色系）— 初始色相: 30（210 的互补色） */
+  --color-primary-50: hsl(30, 30%, 97%);
+  --color-primary-100: hsl(30, 40%, 94%);
+  --color-primary-200: hsl(30, 50%, 88%);
+  --color-primary-300: hsl(30, 55%, 78%);
+  --color-primary-400: hsl(30, 60%, 65%);
+  --color-primary-500: hsl(30, 70%, 50%);
+  --color-primary-600: hsl(30, 72%, 40%);
+  --color-primary-700: hsl(30, 65%, 32%);
+  --color-primary-800: hsl(30, 55%, 25%);
+  --color-primary-900: hsl(30, 50%, 18%);
+  --color-primary-950: hsl(30, 45%, 10%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-surface-50);
+  color: var(--color-surface-900);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
